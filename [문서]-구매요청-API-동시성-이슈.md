@@ -246,3 +246,7 @@ Number of system rows inserted 3097, updated 8233, deleted 2868, read 62206
 END OF INNODB MONITOR OUTPUT
 ============================
 ```
+
+## 해결
+
+https://github.com/kst6294/wanted-preonboarding-challenge-backend-20/pull/3#discussion_r1622327198
